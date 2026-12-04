@@ -1,5 +1,8 @@
 # Scriptorium Arcanum
+Un progetto di Officina degli Enigmi
 
+[![Licenza codice: GPL v3](https://img.shields.io/badge/licenza%20codice-GPL%20v3-blue)](https://www.gnu.org/licenses/gpl-3.0.html)
+[![Licenza contenuti: CC BY-SA 4.0](https://img.shields.io/badge/licenza%20contenuti-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/deed.it)
 ![Versione](https://img.shields.io/badge/versione-1.0.2-b08a45)
 ![Formato](https://img.shields.io/badge/formato-HTML%20singolo-lightgrey)
 ![Rete](https://img.shields.io/badge/rete-non%20necessaria-lightgrey)
@@ -68,9 +71,14 @@ Non verificato:
 
 Non implementato: esercizi di cifratura (gli esercizi attuali chiedono solo di decifrare), analisi delle frequenze guidata, diagramma delle fasi storiche.
 
-## Licenza
+## Licenze
 
-Questo progetto è rilasciato sotto la licenza GNU Affero General Public License 3.0. Leggi il file LICENSE per riferimento.
+- **Codice** (`index.html` e script): GNU GPL versione 3 o successive (`GPL-3.0-or-later`) — testo completo nel file `LICENSE`. Lo stesso vale per le applicazioni del museo, ciascuna nel proprio repository.
+- **Testi e contenuti** (`reperti.json`, schede, percorsi): [Creative Commons Attribuzione – Condividi allo stesso modo 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it) (CC BY-SA 4.0).
+- **Immagini** (`img/`): CC BY-SA 4.0. Gli screenshot mostrano le interfacce delle applicazioni; l'immagine di anteprima per le condivisioni (`og-image.png`) è stata realizzata per questo progetto. Eventuali elementi di terzi visibili nelle app mantengono la propria licenza.
+- **Font Cinzel** (`fonts/`): © The Cinzel Project Authors, SIL Open Font License 1.1 — testo in `fonts/Cinzel-OFL.txt`. Il font resta sotto la propria licenza e non è coperto dalla GPL.
+
+Copyright © 2026 Alessandro Valli.
 
 ---
 OFFICINA DEGLI ENIGMI · Machina N° 013 · VERSIONE 1.0.2
