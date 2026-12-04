@@ -73,7 +73,7 @@ Non implementato: esercizi di cifratura (gli esercizi attuali chiedono solo di d
 
 ## Licenze
 
-- **Codice** (`index.html` e script): GNU GPL versione 3 o successive (`GPL-3.0-or-later`) — testo completo nel file `LICENSE`. Lo stesso vale per le applicazioni del museo, ciascuna nel proprio repository.
+- **Codice** (`index.html` e script): GNU GPL versione 3 o successive (`GPL-3.0-or-later`) — testo completo nel file `LICENSE`.
 - **Testi e contenuti** (schede, percorsi, storia, tutorial): [Creative Commons Attribuzione – Condividi allo stesso modo 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it) (CC BY-SA 4.0).
 
 Copyright © 2026 Alessandro Valli.
